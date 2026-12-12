@@ -83,3 +83,9 @@ background:radial-gradient(60% 50% at 78% 28%,#e8b8ab 0%,transparent 70%),radial
 .nota-cta{font-size:.78rem;color:var(--muted);margin-top:14px}
 @media(max-width:860px){.cats{grid-template-columns:repeat(3,1fr)}.topo nav{gap:16px}.topo .dir{display:none}.topo-in{grid-template-columns:1fr auto}}
 @media(max-width:560px){.cats{grid-template-columns:repeat(2,1fr)}.topo-in{padding:0 16px}.topo nav a:nth-child(n+3){display:none}.logo{font-size:1.7rem}.art{font-size:1.05rem}}
+
+.cta-mini{background:var(--rosa);border-radius:18px;padding:20px 24px;margin:2.2em 0 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cta-mini p{margin:0;font-weight:500;flex:1 1 220px}
+.cta-mini .btn-ml{padding:14px 26px}
+.btn-fixo{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:30;background:#2b2724;color:#fff;font-weight:500;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:14px 26px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap}
+@media(max-width:560px){.btn-fixo{left:12px;right:12px;transform:none;text-align:center;white-space:normal}.rodape{padding-bottom:90px}}
