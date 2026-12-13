@@ -234,3 +234,6 @@ summary::-webkit-details-marker{display:none}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 .cat li a span{font-size:1.5rem;line-height:1;color:var(--muted)}
+.foto-produto{margin:2em auto;max-width:400px;text-align:center}
+.foto-produto img{width:100%;height:auto;border-radius:var(--raio-g);background:#f7f7f7}
+.foto-produto figcaption{font-family:var(--titulo);font-size:.85rem;color:var(--muted);margin-top:10px}
