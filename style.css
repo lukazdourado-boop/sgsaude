@@ -240,3 +240,4 @@ summary::-webkit-details-marker{display:none}
 .art-item .art-capa.com-foto{background:#f7f7f7}
 .art-capa.com-foto img{width:100%;height:100%;object-fit:cover}
 @media(max-width:760px){.art-item .art-capa.com-foto{aspect-ratio:4/3}}
+.art-item.saude .art-capa.com-foto{background:#DDF3EA}
