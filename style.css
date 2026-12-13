@@ -237,3 +237,6 @@ summary::-webkit-details-marker{display:none}
 .foto-produto{margin:2em auto;max-width:400px;text-align:center}
 .foto-produto img{width:100%;height:auto;border-radius:var(--raio-g);background:#f7f7f7}
 .foto-produto figcaption{font-family:var(--titulo);font-size:.85rem;color:var(--muted);margin-top:10px}
+.art-item .art-capa.com-foto{background:#f7f7f7}
+.art-capa.com-foto img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.art-item .art-capa.com-foto{aspect-ratio:4/3}}
